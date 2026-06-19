@@ -78,17 +78,17 @@ export const Loader: React.FC<LoaderProps> = ({ onComplete }) => {
           <div className="relative flex flex-col items-center">
             {/* Custom SVG logo designed for drawing */}
             <svg
-              width="240"
+              width="220"
               height="120"
-              viewBox="0 0 240 100"
+              viewBox="0 0 220 100"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
               className="w-48 h-24 md:w-64 md:h-32"
             >
-              {/* Drawing Staircase outline */}
+              {/* Drawing ascending staircase outline with exact dimensions */}
               <motion.path
-                d="M 125,85 L 149,85 L 149,70 L 173,70 L 173,55 L 197,55 L 197,85 L 125,85 Z"
-                stroke="#06b6d4"
+                d="M 125,92 L 125,81 L 145,81 L 145,70 L 165,70 L 165,59 L 185,59 L 185,70 L 165,70 L 165,81 L 145,81 L 145,92 Z"
+                stroke="#12B8E6"
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
@@ -99,11 +99,11 @@ export const Loader: React.FC<LoaderProps> = ({ onComplete }) => {
               />
 
               {/* Animate Orange Dots */}
-              {/* Dot over 'i' */}
+              {/* Top Dot (#FF6B2C) centered above 'I' */}
               <motion.circle
-                cx="20"
-                cy="12"
-                r="7"
+                cx="16"
+                cy="8"
+                r="5.5"
                 className="fill-brand-orange"
                 variants={dotVariants}
                 custom={1.6}
@@ -111,11 +111,11 @@ export const Loader: React.FC<LoaderProps> = ({ onComplete }) => {
                 animate="visible"
               />
 
-              {/* Dot at the bottom-right of staircase */}
+              {/* Bottom Dot (#FF6B2C) at bottom-right of staircase */}
               <motion.circle
-                cx="209"
-                cy="80"
-                r="7"
+                cx="195"
+                cy="86"
+                r="5.5"
                 className="fill-brand-orange"
                 variants={dotVariants}
                 custom={1.8}
@@ -124,31 +124,33 @@ export const Loader: React.FC<LoaderProps> = ({ onComplete }) => {
               />
 
               {/* Animated Typography */}
-              {/* "iedc" */}
+              {/* "IEDC" */}
               <motion.text
-                x="10"
-                y="50"
-                className="font-bold fill-white"
+                x="6"
+                y="46"
+                className="fill-white"
                 style={{
-                  fontFamily: "var(--font-sans), system-ui, sans-serif",
-                  fontSize: "44px",
-                  letterSpacing: "-1px",
+                  fontFamily: "'Montserrat', 'Poppins', 'Arial Black', system-ui, sans-serif",
+                  fontSize: "46px",
+                  fontWeight: 900,
+                  letterSpacing: "-1.5px",
                 }}
                 variants={textVariants}
                 initial="hidden"
                 animate="visible"
               >
-                iedc
+                IEDC
               </motion.text>
 
               {/* "RIT" */}
               <motion.text
-                x="10"
+                x="6"
                 y="92"
-                className="font-bold fill-white"
+                className="fill-white"
                 style={{
-                  fontFamily: "var(--font-sans), system-ui, sans-serif",
-                  fontSize: "44px",
+                  fontFamily: "'Montserrat', 'Poppins', 'Arial Black', system-ui, sans-serif",
+                  fontSize: "46px",
+                  fontWeight: 900,
                   letterSpacing: "1px",
                 }}
                 variants={textVariants}

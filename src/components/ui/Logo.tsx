@@ -11,51 +11,54 @@ export const IEDCRITLogo: React.FC<LogoProps> = ({ className = "", height = 48, 
     <svg
       width={width}
       height={height}
-      viewBox="0 0 240 100"
+      viewBox="0 0 220 100"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
     >
-      {/* Top Dot (Orange) over 'i' */}
-      <circle cx="20" cy="12" r="7" className="fill-brand-orange" />
+      {/* Top Orange Dot (#FF6B2C) centered above 'I' */}
+      <circle cx="16" cy="8" r="5.5" className="fill-brand-orange" />
 
-      {/* "iedc" text group */}
+      {/* "IEDC" — bold uppercase, line 1 */}
       <text
-        x="10"
-        y="50"
-        className="font-bold fill-current"
+        x="6"
+        y="46"
+        className="fill-current"
         style={{
-          fontFamily: "var(--font-sans), system-ui, sans-serif",
-          fontSize: "44px",
-          letterSpacing: "-1px",
+          fontFamily: "'Montserrat', 'Poppins', 'Arial Black', system-ui, sans-serif",
+          fontSize: "46px",
+          fontWeight: 900,
+          letterSpacing: "-1.5px",
         }}
       >
-        iedc
+        IEDC
       </text>
 
-      {/* "RIT" text group */}
+      {/* "RIT" — bold uppercase, line 2 */}
       <text
-        x="10"
+        x="6"
         y="92"
-        className="font-bold fill-current"
+        className="fill-current"
         style={{
-          fontFamily: "var(--font-sans), system-ui, sans-serif",
-          fontSize: "44px",
+          fontFamily: "'Montserrat', 'Poppins', 'Arial Black', system-ui, sans-serif",
+          fontSize: "46px",
+          fontWeight: 900,
           letterSpacing: "1px",
         }}
       >
         RIT
       </text>
 
-      {/* Staircase Graphic (Cyan) next to RIT */}
-      {/* Starts after 'RIT' text (~115px x-coordinate) */}
-      <path
-        d="M 125,85 L 149,85 L 149,70 L 173,70 L 173,55 L 197,55 L 197,85 L 125,85 Z"
-        className="fill-brand-cyan"
-      />
+      {/* Cyan ascending staircase — 3 equal blocks arranged diagonally, corners slightly rounded (rx="4") */}
+      {/* Step 1 — bottom-left */}
+      <rect x="125" y="81" width="20" height="11" rx="4" className="fill-brand-cyan" />
+      {/* Step 2 — middle */}
+      <rect x="145" y="70" width="20" height="11" rx="4" className="fill-brand-cyan" />
+      {/* Step 3 — top-right */}
+      <rect x="165" y="59" width="20" height="11" rx="4" className="fill-brand-cyan" />
 
-      {/* Staircase Bottom-Right Dot (Orange) */}
-      <circle cx="209" cy="80" r="7" className="fill-brand-orange" />
+      {/* Bottom Orange Dot (#FF6B2C) near lower-right of staircase, slightly detached */}
+      <circle cx="195" cy="86" r="5.5" className="fill-brand-orange" />
     </svg>
   );
 };
